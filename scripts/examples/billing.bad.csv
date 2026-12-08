@@ -1,0 +1,14 @@
+service,resource_id,usage_type,cost,tags
+Compute,i-0a11,OnDemand-Instance-Hours:m5.2xlarge,280.32,
+Compute,i-0a12,OnDemand-Instance-Hours:m5.2xlarge,280.32,
+Compute,i-0a13,OnDemand-Instance-Hours:m5.2xlarge,280.32,
+Compute,i-0a14,OnDemand-Instance-Hours:m5.2xlarge,280.32,
+Compute,i-0b21,OnDemand-Instance-Hours:c5.large,132.10,env=prod
+Compute,i-0b22,OnDemand-Instance-Hours:c5.large,132.10,env=prod
+Compute,i-0c31,OnDemand-Instance-Hours:t3.medium,30.37,
+Object Storage,bkt-logs,TimedStorage-ByteHrs,845.00,
+Object Storage,bkt-media,TimedStorage-ByteHrs,310.00,env=prod;team=content
+Database,db-orders,InstanceUsage:db.r5.large,276.00,
+Block Storage,vol-0d41,EBS-Idle-Volume-GB-Mo,46.00,
+Data Transfer,net-cdn,DataTransfer-Out-Bytes,1450.00,env=prod;team=content
+Logs,lg-app,DataIngestion-Bytes,about 130,env=prod;team=platform
